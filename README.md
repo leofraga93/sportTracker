@@ -1,21 +1,47 @@
 # sportTracker
 
-## 💻 Projeto pela Faculdade
+Aplicativo Android acadêmico para registrar atividades físicas, acompanhar o percurso por GPS/mapa e consultar o histórico de exercícios.
 
-O sportTracker é uma aplicação mobile, onde o usuário pode indicar quais exercícios ele fez ou pretende fazer, onde consegue medir o consumo de calorias e controlar as atividades realizadas.
+## Status
 
-## 🚀 Tecnologias
+**Projeto acadêmico concluído**, desenvolvido em equipe durante a graduação em Análise e Desenvolvimento de Sistemas (UNIFACS).
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+## Stack
 
-- Java
+- Java (Android nativo)
+- Gradle
+- Firebase Authentication
+- Google Play Services (localização/GPS)
+- Google Maps
 
-## 🛠 IDE
+## Funcionalidades implementadas
 
-Projeto desenvolvido para Android através do Android Studio de maneira nativa.
+- Cadastro, login e recuperação de conta com Firebase Authentication.
+- Monitoramento de atividade com GPS e exibição no mapa.
+- Histórico de atividades e coordenadas.
+- Persistência das configurações do usuário.
+- Tela de perfil.
 
-## :memo: Licença
+## Minha atuação
 
-Esse projeto é de patente de seus desenvolvedores e colaboradores e está sob a licença MIT. Veja o arquivo [LICENSE](.github/LICENSE.md) para mais detalhes.
+Projeto em equipe com Italo Pinheiro e Marcos Pinheiro. Fui o autor principal do código (21 commits), responsável pela estrutura inicial do projeto, integração com o Firebase e telas de login/cadastro/recuperação de conta, mapa e monitoramento de atividade por GPS, persistência de configurações, histórico/coordenadas e pelo README.
 
----
+## Como executar
+
+Pré-requisitos: Android Studio e JDK compatível com o projeto.
+
+```powershell
+.\gradlew.bat assembleDebug
+```
+
+Ou abra o projeto no Android Studio e execute em um dispositivo ou emulador. O uso de autenticação e mapa exige a configuração do Firebase/Google Maps do projeto.
+
+## Testes
+
+Há as classes de teste padrão do template Android; não há suíte própria nem workflow de CI.
+
+## Repositório e contato
+
+- Repositório original da equipe: https://github.com/ips97/sportTracker
+- Minha cópia: https://github.com/leofraga93/sportTracker
+- LinkedIn: https://linkedin.com/in/leofraga93
